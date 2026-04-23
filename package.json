@@ -7,7 +7,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --watch index.js",
     "start": "node index.js",
-    "deploy": "sh deploy.sh"
+    "deploy": "sh deploy.sh",
+    "k8s:forward":"kubectl port-forward svc/k8s-demo-api-service 3000:3000"
+    
   },
   "repository": {
     "type": "git",
